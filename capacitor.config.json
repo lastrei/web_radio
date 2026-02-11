@@ -1,0 +1,15 @@
+{
+    "appId": "com.airwave.radio",
+    "appName": "AirWave",
+    "webDir": "dist",
+    "server": {
+        "androidScheme": "https",
+        "cleartext": true,
+        "allowNavigation": [
+            "*"
+        ]
+    },
+    "android": {
+        "allowMixedContent": true
+    }
+}

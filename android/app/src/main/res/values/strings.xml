@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">AirWave</string>
+    <string name="title_activity_main">AirWave</string>
+    <string name="package_name">com.airwave.radio</string>
+    <string name="custom_url_scheme">com.airwave.radio</string>
+</resources>
